@@ -1,7 +1,8 @@
 # Hi 👋, I'm Chanuka Welagedara
 
-**Full Stack Developer | AI & Recruitment Systems Enthusiast | BSc(Hons) Computer Engineering (UG)**  
-Faculty of Engineering, University of Ruhuna  
+**Computer Engineering Graduate | AI Engineer | Full-Stack Developer | Agentic AI & Generative AI Enthusiast**
+**BSc (Hons) in Computer Engineering**
+Faculty of Engineering, University of Ruhuna
 
 ---
 ## 💭 About Me
