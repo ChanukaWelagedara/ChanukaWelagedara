@@ -4,7 +4,6 @@
 Faculty of Engineering, University of Ruhuna  
 
 ---
-
 ## 💭 About Me
 I am a Computer Engineering undergraduate passionate about building scalable and intelligent applications. I have hands-on experience in **Backend, Frontend, DevOps, and QA**.  
 
